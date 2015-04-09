@@ -2,12 +2,16 @@
 
 ## POST
 ### Commands
+
 game_id: Integer, game ID
+
 move: Integer, one of open moves
+
 new: Bool, true if a new game is requested
 
 ## GET
 ### Commands
+
 game_id:Integer, game ID, required
 
 ## Responses
