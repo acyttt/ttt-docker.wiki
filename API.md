@@ -1,4 +1,4 @@
-# Interface: /
+# Interface: /api/
 
 ## POST
 ### Commands
